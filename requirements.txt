@@ -1,0 +1,10 @@
+# AI Core & Audio Processing
+numpy<2.0.0
+numba
+torch
+openai-whisper
+deep-translator
+
+# Environment & Build Tools
+setuptools<82
+wheel
